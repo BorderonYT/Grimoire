@@ -18,4 +18,4 @@ Open Sourced!
 This mod is still in production and WILL have some bugs.
 If you find any bugs join the discord and let me know there
 # Socials:
-Check out the [Discord]([https://discord.gg/gHS9v4CEd5])
+Check out the Discord: https://discord.gg/gHS9v4CEd5
